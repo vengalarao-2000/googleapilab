@@ -1,0 +1,30 @@
+{
+  "name": "labgooglevision",
+  "version": "1.0.0",
+  "description": "Google Cloud Vision API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "vision": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/vision": "^5.3.4",
+    "dotenv": "^17.2.3",
+    "natural": "^8.0.0",
+    "pureimage": "^0.3.17",
+    "redis": "^4.6.5",
+    "yargs": "^17.7.1"
+  },
+  "devDependencies": {
+    "@google-cloud/storage": "^7.0.0",
+    "@types/uuid": "^10.0.0",
+    "@types/yargs": "^17.0.22",
+    "c8": "^10.0.0",
+    "chai": "^4.5.0",
+    "cross-env": "^10.1.0",
+    "mocha": "^10.2.0",
+    "uuid": "^10.0.0"
+  }
+}
